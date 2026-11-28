@@ -6,7 +6,44 @@
 
 
 
- Readme text here
+ # Lidasanden Floating Sauna (reconstruction)
+
+Two mirrored timber sauna cabins on polyethylene dock floats, joined by a central deck with a cold-plunge hatch. Modeled after the floating sauna at Lidasanden on Oppstrynsvatnet, Stryn, Norway (https://lidasanden.no/floating-sauna/).
+
+## Where the dimensions come from
+The website publishes no drawings, only a capacity of 15 people and a "75 m² terrace". Every dimension here is scaled from the site's photos, using the round porthole as the reference (taken as 1.1 m across). The proportions measured in the front, back and shore photos agree with each other:
+- Wall height at the deck side is about 2.05 x the porthole, so the roof underside is 2.25 m above the cabin floor.
+- Gable base is about 2.5 x the porthole (2.75 m). The outer wall leans out at 57 degrees and its top is 1.65 m further out.
+- Mono-pitch roof: 5.6 x 3.7 m, 300 mm thick, rising 4 degrees toward the bench end, overhanging the deck by 0.78 m.
+- Panoramic window and porthole on both gables (front and back).
+- Gap between the cabins: 4.84 m. Front deck: 6.27 m wide, 1.55 m past the cabin fronts. Deck top: 0.7 m above the water.
+- Cabin depth (3.1 m) is an estimate, because no photo shows a cabin side.
+The whole platform, roofs included, covers about 75 m², which matches the published figure if it counts the whole floating structure. Expect absolute sizes to be off by 10-15 %.
+
+Coordinates: X runs across the cabins, -Y faces the shore (front), and Z = 0 is the waterline.
+
+## Structure
+- **Sauna Cabin**, placed twice (the left copy is rotated 180 degrees):
+  - Gable Wall Assembly, used at the front and back: wall panel, panoramic glass, porthole glass and trim rings.
+  - Cabin Shell: floor, deck-side wall with door opening, slanted end wall, roof slab, EPDM membrane and glass door.
+  - Sauna Interior: three tiers of slatted cedar benches and a Harvia 26 Pro stove.
+  - Chimney Pipe and three Eagle dock floats.
+- **Central Deck**: 5/4x6 decking, 2x8 joists, fascia, Deck Floats, Plunge Pool (slatted cedar cage, floor, steps, two hatch lids, handrail) and a deck bench.
+
+## Bill of materials
+Every part carries Add-BOM-Tags for the stock it is built from. Prices were read from live product pages on 2026-11-27 at Home Depot (Seattle store), Menards, The Sauna Place, DockBuilders.com and One Day Glass. Materials total about $47,900.
+
+Assumed construction:
+- Walls: 2x4 framing, R-15 stone wool and a foil vapor barrier, with knotty cedar tongue-and-groove inside and out.
+- Roof: 2x8 joists, R-30 insulation, plywood and EPDM.
+
+Flotation: 11 Eagle floats with about 50,800 lb of rated buoyancy, against a rough loaded weight of 18,000-21,000 lb. That puts the floats a bit under half submerged.
+
+Not included: shipping, tax, labor, mooring anchors and chain, window and door trim, flashing, paint, hinges, and wiring or lighting.
+
+Two prices are estimates, not quotes:
+- **Panoramic window glass** uses One Day Glass's $48/sq ft rate for tempered insulated trapezoids. At about 76 x 83 in, this unit exceeds their 96 x 60 in maximum size, so it needs a local fabricator.
+- **Porthole glass** uses their $56.70/sq ft circle rate applied to a 44 in circle.
 
 
 

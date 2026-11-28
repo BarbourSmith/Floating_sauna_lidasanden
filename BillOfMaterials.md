@@ -2,36 +2,55 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Wood-fired sauna stove with stone basket (~20 kW, for 20-30 m3 room)|2|$0.00||
-|Concrete floating pontoon, 2.6 x 3.1 m, 450 mm freeboard section|6|$0.00||
-|Insulated stainless chimney pipe, 150 mm, black (2.6 m incl. roof flashing)|2|$0.00||
-|Eagle Dock Float 36 x 120 x 32 in (4,398 lb buoyancy), DF-E-36120-32|2|$1378.26|https://dockbuilders.com/products/eagle-dock-float-36-x-120-x-32|
+|Eagle Dock Float 36 x 120 x 32 in (4,398 lb buoyancy), DF-E-36120-32|8|$5513.04|https://dockbuilders.com/products/eagle-dock-float-36-x-120-x-32|
 |Eagle Dock Float 48 x 120 x 32 in (5,785 lb buoyancy), DF-E-48120-32|2|$1842.14|https://dockbuilders.com/products/eagle-dock-float-48-x-120-x-32|
 |Eagle Dock Float 48 x 96 x 28 in (4,060 lb buoyancy), DF-E-48096-28|1|$659.10|https://dockbuilders.com/products/eagle-dock-float-48-x-96-x-28|
+|2x4 x 96 in. #2 Premium KD-HT stud, 058449 (bench supports)|24|$95.52|https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776|
 |2x4 x 96 in. #2 Premium KD-HT stud, 058449 (gable wall framing)|72|$286.56|https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776|
 |2x4 x 96 in. #2 Premium KD-HT stud, 058449 (deck-side wall framing + door header)|32|$127.36|https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776|
 |2x8x12 Premium Fir, 604372 (slanted wall studs)|18|$347.04|https://www.homedepot.com/p/2-in-x-8-in-x-12-ft-Premium-Fir-Dimensional-Lumber-604372/206182009|
 |2x8x12 Premium Fir, 604372 (roof joists, 16 in. o.c.)|30|$578.40|https://www.homedepot.com/p/2-in-x-8-in-x-12-ft-Premium-Fir-Dimensional-Lumber-604372/206182009|
 |23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (cabin subfloor)|6|$255.90|https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683|
 |23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (roof deck)|14|$597.10|https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683|
+|23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (hatch lid, painted)|2|$85.30|https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683|
 |2x6x10 #2 Ground Contact Hem-Fir pressure-treated, 10021172 (cabin floor joists)|18|$303.84|https://www.homedepot.com/p/Construction-Select-2-in-x-6-in-x-10-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10021172/206931768|
+|2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (2 per deck joist, spliced over floats)|24|$685.92|https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773|
+|2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (deck rim joists)|5|$142.90|https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773|
+|Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (bench riser panel)|18|$424.08|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
 |Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (gable wall: exterior cladding + interior paneling)|104|$2450.24|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
 |Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (deck-side wall: cladding + paneling)|52|$1225.12|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
 |Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (slanted wall: cladding + paneling)|96|$2261.76|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
 |Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (sauna ceiling + exterior soffit)|96|$2261.76|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
+|Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (vertical deck fascia cladding)|21|$494.76|https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949|
 |ROCKWOOL R-15 ComfortBatt 3-1/2 x 15 x 47 in., 59.7 sq ft bag (gable wall)|4|$369.52|https://www.homedepot.com/p/ROCKWOOL-R-15-Comfortbatt-3-1-2-in-x-15-in-x-47-in-Fire-Resistant-Stone-Wool-Insulation-Batt-59-7-sq-ft-RXCB351525/202090820|
 |ROCKWOOL R-15 ComfortBatt 3-1/2 x 15 x 47 in., 59.7 sq ft bag (deck-side wall)|2|$184.76|https://www.homedepot.com/p/ROCKWOOL-R-15-Comfortbatt-3-1-2-in-x-15-in-x-47-in-Fire-Resistant-Stone-Wool-Insulation-Batt-59-7-sq-ft-RXCB351525/202090820|
 |ROCKWOOL R-15 ComfortBatt 3-1/2 x 15 x 47 in., 59.7 sq ft bag (slanted wall)|4|$369.52|https://www.homedepot.com/p/ROCKWOOL-R-15-Comfortbatt-3-1-2-in-x-15-in-x-47-in-Fire-Resistant-Stone-Wool-Insulation-Batt-59-7-sq-ft-RXCB351525/202090820|
 |ROCKWOOL R-30 ComfortBatt 7-1/4 x 15 x 47 in., 29.9 sq ft bag (roof)|10|$1040.00|https://www.homedepot.com/p/ROCKWOOL-R-30-Comfortbatt-7-1-4-in-x-15-in-x-47-in-Fire-Resistant-Stone-Wool-Insulation-Batt-29-9-sqft-RXCB301525/203844243|
+|Simpson Strong-Tie LUS28Z ZMAX face-mount joist hanger, 2x8|24|$67.92|https://www.homedepot.com/p/Simpson-Strong-Tie-LUS-ZMAX-Galvanized-Face-Mount-Joist-Hanger-for-2x8-Nominal-Lumber-LUS28Z/100374921|
+|AC2 5/4 x 6 x 16' #2 green pressure-treated decking, SKU 1110669|43|$811.84|https://www.menards.com/main/building-materials/decking-deck-materials/pressure-treated-decking/ac2-reg-2-standard-grade-green-pressure-treated-thick-decking/1110669/p-1444422768455-c-4522727767159534.htm|
 |5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (sauna floor boards)|24|$1055.76|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)|13|$571.87|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage floor)|3|$131.97|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)|1.36|$59.84|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (deck bench seat slats)|2|$87.98|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
 |1 x 10 x 12' Red Cedar Board, SKU 1071740 (roof fascia)|12|$835.08|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-10-red-cedar-board/1071740/p-1444422755823-c-13115.htm|
 |1 x 8 x 12' Red Cedar Board, SKU 1071588 (porthole trim ring segments)|8|$335.84|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
+|1 x 8 x 12' Red Cedar Board, SKU 1071588 (plunge cage frame battens)|4|$167.92|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
+|1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench end frame)|2|$83.96|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
+|1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench back rail)|2|$83.96|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
+|AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail post)|2|$25.96|https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm|
+|AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)|1|$12.98|https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm|
 |Seal Trust EPDM latex bonding adhesive, 1 gal (100 sq ft), MSTLB-1|6|$419.70|https://www.menards.com/main/building-materials/roofing/low-slope-roofing/epdm-rubber-roofing-latex-bonding-adhesive/mstlb-1/p-1642874273723018-c-5821.htm|
 |10' x 20' EPDM rubber roofing, 45 mil, SKU 1519008 (2 sheets seamed, turned down over fascia)|4|$879.96|https://www.menards.com/main/building-materials/roofing/low-slope-roofing/epdm-rubber-roofing/1519008/p-1642874302869933-c-5821.htm|
 |Grip Fast 2 in. 15-deg stainless ring-shank siding nails, 600 ct (all cabin cladding and paneling)|12|$341.88|https://www.menards.com/main/hardware/fasteners-connectors/collated-nails-screws-staples/collated-nails-cleats/grip-fast-reg-15-deg-wire-stainless-steel-ring-shank-full-round-head-siding-nail-600-count/hpl2088235/p-1642874278008372-c-19718.htm|
+|Midwest Fastener #9 x 2-1/2 in. stainless deck screws, 5 lb box (~426), model 09614 (all decking)|3|$323.07|https://www.menards.com/main/hardware/fasteners-connectors/screws/deck-screws/midwest-fastener-reg-9-x-2-1-2-star-drive-stainless-steel-exterior-bugle-head-deck-screw-5-lb-box/09614/p-1444439711816-c-8929.htm|
 |Custom tempered insulated glass unit, 44 in. circle (10.6 sq ft), 1 in. clear/clear (One Day Glass, $56.70/sq ft circle rate)|4|$2395.00|https://www.onedayglass.com/order-online/?type=DualPaneUnit&shape=circle|
 |Custom tempered insulated glass unit, trapezoid approx. 27 sq ft, 1 in. clear/clear (One Day Glass, $48/sq ft trapezoid rate)|4|$5184.00|https://www.onedayglass.com/order-online/?type=DualPaneUnit&shape=trapazoid|
 |All Glass Door-Bronze 24-1/2 x 80-1/8 in., pre-hung in alder jamb, HTG-2782B|2|$1890.00|https://www.saunaplace.com/products/all-glass-door-bronze-24-1-2-x-80-1-8|
+|Clear Western Red Cedar sauna bench board 1x4 S4S, 10 ft (sold in bundles of 5 for $302.80)|30|$1816.80|https://www.saunaplace.com/products/clear-western-red-cedar-sauna-wood-bench-board-1x4-s4s?variant=42640375709767|
+|Harvia 26 Pro wood-burning sauna stove, WKPR26M (26.6 kW, rated 353-918 cu ft)|2|$4132.00|https://www.saunaplace.com/products/harvia-26-pro|
+|Harvia sauna heater stones 4-6 in., 44 lb box, AC3020 (26 Pro needs 110 lb min.)|6|$372.00|https://www.saunaplace.com/products/harvia-sauna-heater-stones-10-15-cm-20-kg|
+|Harvia WHP1500 stainless steel chimney kit (1.5 m insulated chimney + 1 m smoke pipe, roof flange, cap)|2|$2974.00|https://www.saunaplace.com/products/harvia-stainless-steel-chimney-kit|
 |Sauna foil vapor barrier, 3.28 x 82 ft roll (269 sq ft), covers slanted wall + both gable walls|2|$105.98|https://www.saunaplace.com/products/type-c-single-sided-foil-vapor-barrier|
 |Sauna foil vapor barrier, 3.28 x 82 ft roll (269 sq ft), covers ceiling + deck-side wall|2|$105.98|https://www.saunaplace.com/products/type-c-single-sided-foil-vapor-barrier|
-|Total: |653|$30087.56| |
+|Total: |883.36|$47874.89| |

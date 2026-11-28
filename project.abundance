@@ -4246,6 +4246,43 @@
                   "topLevel": false,
                   "allAtoms": [
                     {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.88,
+                      "y": 0.6,
+                      "uniqueID": "id-1974",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Clear Western Red Cedar sauna bench board 1x4 S4S, 10 ft (sold in bundles of 5 for $302.80)",
+                          "currentEquation": "Clear Western Red Cedar sauna bench board 1x4 S4S, 10 ft (sold in bundles of 5 for $302.80)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 60.56
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.saunaplace.com/products/clear-western-red-cedar-sauna-wood-bench-board-1x4-s4s?variant=42640375709767",
+                          "currentEquation": "https://www.saunaplace.com/products/clear-western-red-cedar-sauna-wood-bench-board-1x4-s4s?variant=42640375709767"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Clear Western Red Cedar sauna bench board 1x4 S4S, 10 ft (sold in bundles of 5 for $302.80)",
+                        "numberNeeded": 1,
+                        "costUSD": 60.56,
+                        "source": "https://www.saunaplace.com/products/clear-western-red-cedar-sauna-wood-bench-board-1x4-s4s?variant=42640375709767"
+                      }
+                    },
+                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -4305,6 +4342,11 @@
                   ],
                   "allConnectors": [
                     {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-1974",
+                      "ap2ID": "id-621"
+                    },
+                    {
                       "ap2Name": "geometry",
                       "ap1ID": "id-623",
                       "ap2ID": "id-627"
@@ -4315,9 +4357,9 @@
                       "ap2ID": "id-631"
                     },
                     {
-                      "ap2Name": "number or geometry",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-631",
-                      "ap2ID": "id-621"
+                      "ap2ID": "id-1974"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -4698,6 +4740,80 @@
                   "topLevel": false,
                   "allAtoms": [
                     {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.88,
+                      "y": 0.35,
+                      "uniqueID": "id-1981",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (bench riser panel)",
+                          "currentEquation": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (bench riser panel)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 3
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 70.68
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949",
+                          "currentEquation": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (bench riser panel)",
+                        "numberNeeded": 3,
+                        "costUSD": 70.68,
+                        "source": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949"
+                      }
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.93,
+                      "y": 0.6,
+                      "uniqueID": "id-1988",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "2x4 x 96 in. #2 Premium KD-HT stud, 058449 (bench supports)",
+                          "currentEquation": "2x4 x 96 in. #2 Premium KD-HT stud, 058449 (bench supports)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 4
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 15.92
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776",
+                          "currentEquation": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "2x4 x 96 in. #2 Premium KD-HT stud, 058449 (bench supports)",
+                        "numberNeeded": 4,
+                        "costUSD": 15.92,
+                        "source": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776"
+                      }
+                    },
+                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -4782,6 +4898,16 @@
                   "allConnectors": [
                     {
                       "ap2Name": "geometry",
+                      "ap1ID": "id-1981",
+                      "ap2ID": "id-1988"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-1988",
+                      "ap2ID": "id-706"
+                    },
+                    {
+                      "ap2Name": "geometry",
                       "ap1ID": "id-708",
                       "ap2ID": "id-712"
                     },
@@ -4796,9 +4922,9 @@
                       "ap2ID": "id-722"
                     },
                     {
-                      "ap2Name": "number or geometry",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-722",
-                      "ap2ID": "id-706"
+                      "ap2ID": "id-1981"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -5233,6 +5359,43 @@
               "topLevel": false,
               "allAtoms": [
                 {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.62,
+                  "y": 0.85,
+                  "uniqueID": "id-1995",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Harvia sauna heater stones 4-6 in., 44 lb box, AC3020 (26 Pro needs 110 lb min.)",
+                      "currentEquation": "Harvia sauna heater stones 4-6 in., 44 lb box, AC3020 (26 Pro needs 110 lb min.)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 3
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 186
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.saunaplace.com/products/harvia-sauna-heater-stones-10-15-cm-20-kg",
+                      "currentEquation": "https://www.saunaplace.com/products/harvia-sauna-heater-stones-10-15-cm-20-kg"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Harvia sauna heater stones 4-6 in., 44 lb box, AC3020 (26 Pro needs 110 lb min.)",
+                    "numberNeeded": 3,
+                    "costUSD": 186,
+                    "source": "https://www.saunaplace.com/products/harvia-sauna-heater-stones-10-15-cm-20-kg"
+                  }
+                },
+                {
                   "atomType": "Output",
                   "x": 0.98,
                   "y": 0.5,
@@ -5395,8 +5558,8 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Wood-fired sauna stove with stone basket (~20 kW, for 20-30 m3 room)",
-                      "currentEquation": "Wood-fired sauna stove with stone basket (~20 kW, for 20-30 m3 room)"
+                      "ioValue": "Harvia 26 Pro wood-burning sauna stove, WKPR26M (26.6 kW, rated 353-918 cu ft)",
+                      "currentEquation": "Harvia 26 Pro wood-burning sauna stove, WKPR26M (26.6 kW, rated 353-918 cu ft)"
                     },
                     {
                       "name": "Number Needed",
@@ -5404,22 +5567,28 @@
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 0
+                      "ioValue": 2066
                     },
                     {
                       "name": "Source Link",
-                      "ioValue": ""
+                      "ioValue": "https://www.saunaplace.com/products/harvia-26-pro",
+                      "currentEquation": "https://www.saunaplace.com/products/harvia-26-pro"
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Wood-fired sauna stove with stone basket (~20 kW, for 20-30 m3 room)",
+                    "BOMitemName": "Harvia 26 Pro wood-burning sauna stove, WKPR26M (26.6 kW, rated 353-918 cu ft)",
                     "numberNeeded": 1,
-                    "costUSD": 0,
-                    "source": ""
+                    "costUSD": 2066,
+                    "source": "https://www.saunaplace.com/products/harvia-26-pro"
                   }
                 }
               ],
               "allConnectors": [
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-1995",
+                  "ap2ID": "id-834"
+                },
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-806",
@@ -5451,9 +5620,9 @@
                   "ap2ID": "id-831"
                 },
                 {
-                  "ap2Name": "Shape2",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-831",
-                  "ap2ID": "id-834"
+                  "ap2ID": "id-1995"
                 },
                 {
                   "ap2Name": "geometry",
@@ -5649,8 +5818,8 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Insulated stainless chimney pipe, 150 mm, black (2.6 m incl. roof flashing)",
-                  "currentEquation": "Insulated stainless chimney pipe, 150 mm, black (2.6 m incl. roof flashing)"
+                  "ioValue": "Harvia WHP1500 stainless steel chimney kit (1.5 m insulated chimney + 1 m smoke pipe, roof flange, cap)",
+                  "currentEquation": "Harvia WHP1500 stainless steel chimney kit (1.5 m insulated chimney + 1 m smoke pipe, roof flange, cap)"
                 },
                 {
                   "name": "Number Needed",
@@ -5658,18 +5827,19 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 0
+                  "ioValue": 1487
                 },
                 {
                   "name": "Source Link",
-                  "ioValue": ""
+                  "ioValue": "https://www.saunaplace.com/products/harvia-stainless-steel-chimney-kit",
+                  "currentEquation": "https://www.saunaplace.com/products/harvia-stainless-steel-chimney-kit"
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Insulated stainless chimney pipe, 150 mm, black (2.6 m incl. roof flashing)",
+                "BOMitemName": "Harvia WHP1500 stainless steel chimney kit (1.5 m insulated chimney + 1 m smoke pipe, roof flange, cap)",
                 "numberNeeded": 1,
-                "costUSD": 0,
-                "source": ""
+                "costUSD": 1487,
+                "source": "https://www.saunaplace.com/products/harvia-stainless-steel-chimney-kit"
               }
             }
           ],
@@ -5804,8 +5974,8 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Concrete floating pontoon, 2.6 x 3.1 m, 450 mm freeboard section",
-                  "currentEquation": "Concrete floating pontoon, 2.6 x 3.1 m, 450 mm freeboard section"
+                  "ioValue": "Eagle Dock Float 36 x 120 x 32 in (4,398 lb buoyancy), DF-E-36120-32",
+                  "currentEquation": "Eagle Dock Float 36 x 120 x 32 in (4,398 lb buoyancy), DF-E-36120-32"
                 },
                 {
                   "name": "Number Needed",
@@ -5813,18 +5983,19 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 0
+                  "ioValue": 689.13
                 },
                 {
                   "name": "Source Link",
-                  "ioValue": ""
+                  "ioValue": "https://dockbuilders.com/products/eagle-dock-float-36-x-120-x-32",
+                  "currentEquation": "https://dockbuilders.com/products/eagle-dock-float-36-x-120-x-32"
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Concrete floating pontoon, 2.6 x 3.1 m, 450 mm freeboard section",
+                "BOMitemName": "Eagle Dock Float 36 x 120 x 32 in (4,398 lb buoyancy), DF-E-36120-32",
                 "numberNeeded": 1,
-                "costUSD": 0,
-                "source": ""
+                "costUSD": 689.13,
+                "source": "https://dockbuilders.com/products/eagle-dock-float-36-x-120-x-32"
               }
             }
           ],
@@ -5974,7 +6145,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "Readme text here",
+      "readMeText": "# Lidasanden Floating Sauna (reconstruction)\n\nTwo mirrored timber sauna cabins on polyethylene dock floats, joined by a central deck with a cold-plunge hatch. Modeled after the floating sauna at Lidasanden on Oppstrynsvatnet, Stryn, Norway (https://lidasanden.no/floating-sauna/).\n\n## Where the dimensions come from\nThe website publishes no drawings, only a capacity of 15 people and a \"75 m² terrace\". Every dimension here is scaled from the site's photos, using the round porthole as the reference (taken as 1.1 m across). The proportions measured in the front, back and shore photos agree with each other:\n- Wall height at the deck side is about 2.05 x the porthole, so the roof underside is 2.25 m above the cabin floor.\n- Gable base is about 2.5 x the porthole (2.75 m). The outer wall leans out at 57 degrees and its top is 1.65 m further out.\n- Mono-pitch roof: 5.6 x 3.7 m, 300 mm thick, rising 4 degrees toward the bench end, overhanging the deck by 0.78 m.\n- Panoramic window and porthole on both gables (front and back).\n- Gap between the cabins: 4.84 m. Front deck: 6.27 m wide, 1.55 m past the cabin fronts. Deck top: 0.7 m above the water.\n- Cabin depth (3.1 m) is an estimate, because no photo shows a cabin side.\nThe whole platform, roofs included, covers about 75 m², which matches the published figure if it counts the whole floating structure. Expect absolute sizes to be off by 10-15 %.\n\nCoordinates: X runs across the cabins, -Y faces the shore (front), and Z = 0 is the waterline.\n\n## Structure\n- **Sauna Cabin**, placed twice (the left copy is rotated 180 degrees):\n  - Gable Wall Assembly, used at the front and back: wall panel, panoramic glass, porthole glass and trim rings.\n  - Cabin Shell: floor, deck-side wall with door opening, slanted end wall, roof slab, EPDM membrane and glass door.\n  - Sauna Interior: three tiers of slatted cedar benches and a Harvia 26 Pro stove.\n  - Chimney Pipe and three Eagle dock floats.\n- **Central Deck**: 5/4x6 decking, 2x8 joists, fascia, Deck Floats, Plunge Pool (slatted cedar cage, floor, steps, two hatch lids, handrail) and a deck bench.\n\n## Bill of materials\nEvery part carries Add-BOM-Tags for the stock it is built from. Prices were read from live product pages on 2026-11-27 at Home Depot (Seattle store), Menards, The Sauna Place, DockBuilders.com and One Day Glass. Materials total about $47,900.\n\nAssumed construction:\n- Walls: 2x4 framing, R-15 stone wool and a foil vapor barrier, with knotty cedar tongue-and-groove inside and out.\n- Roof: 2x8 joists, R-30 insulation, plywood and EPDM.\n\nFlotation: 11 Eagle floats with about 50,800 lb of rated buoyancy, against a rough loaded weight of 18,000-21,000 lb. That puts the floats a bit under half submerged.\n\nNot included: shipping, tax, labor, mooring anchors and chain, window and door trim, flashing, paint, hinges, and wiring or lighting.\n\nTwo prices are estimates, not quotes:\n- **Panoramic window glass** uses One Day Glass's $48/sq ft rate for tempered insulated trapezoids. At about 76 x 83 in, this unit exceeds their 96 x 60 in maximum size, so it needs a local fabricator.\n- **Porthole glass** uses their $56.70/sq ft circle rate applied to a 44 in circle.",
       "global": true
     },
     {
@@ -6168,6 +6339,80 @@
                     }
                   ],
                   "selectedColor": "Brown"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.85,
+                  "y": 0.35,
+                  "uniqueID": "id-2016",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (2 per deck joist, spliced over floats)",
+                      "currentEquation": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (2 per deck joist, spliced over floats)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 2
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 57.16
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773",
+                      "currentEquation": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (2 per deck joist, spliced over floats)",
+                    "numberNeeded": 2,
+                    "costUSD": 57.16,
+                    "source": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773"
+                  }
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.92,
+                  "y": 0.6,
+                  "uniqueID": "id-2023",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Simpson Strong-Tie LUS28Z ZMAX face-mount joist hanger, 2x8",
+                      "currentEquation": "Simpson Strong-Tie LUS28Z ZMAX face-mount joist hanger, 2x8"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 2
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 5.66
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.homedepot.com/p/Simpson-Strong-Tie-LUS-ZMAX-Galvanized-Face-Mount-Joist-Hanger-for-2x8-Nominal-Lumber-LUS28Z/100374921",
+                      "currentEquation": "https://www.homedepot.com/p/Simpson-Strong-Tie-LUS-ZMAX-Galvanized-Face-Mount-Joist-Hanger-for-2x8-Nominal-Lumber-LUS28Z/100374921"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Simpson Strong-Tie LUS28Z ZMAX face-mount joist hanger, 2x8",
+                    "numberNeeded": 2,
+                    "costUSD": 5.66,
+                    "source": "https://www.homedepot.com/p/Simpson-Strong-Tie-LUS-ZMAX-Galvanized-Face-Mount-Joist-Hanger-for-2x8-Nominal-Lumber-LUS28Z/100374921"
+                  }
                 }
               ],
               "allConnectors": [
@@ -6182,8 +6427,18 @@
                   "ap2ID": "id-1112"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1112",
+                  "ap2ID": "id-2016"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2016",
+                  "ap2ID": "id-2023"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2023",
                   "ap2ID": "id-1102"
                 }
               ],
@@ -6950,6 +7205,80 @@
                 }
               ],
               "selectedColor": "Tan"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.9,
+              "y": 0.3,
+              "uniqueID": "id-2030",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (deck rim joists)",
+                  "currentEquation": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (deck rim joists)"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 5
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 142.9
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773",
+                  "currentEquation": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "2x8x12 #2 Ground Contact Hem-Fir pressure-treated, 10043071 (deck rim joists)",
+                "numberNeeded": 5,
+                "costUSD": 142.9,
+                "source": "https://www.homedepot.com/p/Construction-Select-2-in-x-8-in-x-12-ft-2-Ground-Contact-Hem-Fir-Pressure-Treated-Lumber-10043071/206931773"
+              }
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.95,
+              "y": 0.6,
+              "uniqueID": "id-2037",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (vertical deck fascia cladding)",
+                  "currentEquation": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (vertical deck fascia cladding)"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 21
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 494.76
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949",
+                  "currentEquation": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Pattern Stock Cedar T&G board 1x6 x 12 ft, 906909 (vertical deck fascia cladding)",
+                "numberNeeded": 21,
+                "costUSD": 494.76,
+                "source": "https://www.homedepot.com/p/Pattern-Stock-Cedar-Tongue-and-Groove-Board-Common-1-in-x-6-in-x-12-ft-Actual-0-625-in-x-5-37-in-x-144-in-906909/100071949"
+              }
             }
           ],
           "allConnectors": [
@@ -6984,8 +7313,18 @@
               "ap2ID": "id-1239"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-1239",
+              "ap2ID": "id-2030"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2030",
+              "ap2ID": "id-2037"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-2037",
               "ap2ID": "id-1202"
             }
           ],
@@ -7171,6 +7510,80 @@
                     }
                   ],
                   "selectedColor": "Tan"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.88,
+                  "y": 0.3,
+                  "uniqueID": "id-2044",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)",
+                      "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 13
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 571.87
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)",
+                    "numberNeeded": 13,
+                    "costUSD": 571.87,
+                    "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                  }
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.94,
+                  "y": 0.6,
+                  "uniqueID": "id-2051",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (plunge cage frame battens)",
+                      "currentEquation": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (plunge cage frame battens)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 4
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 167.92
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (plunge cage frame battens)",
+                    "numberNeeded": 4,
+                    "costUSD": 167.92,
+                    "source": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                  }
                 }
               ],
               "allConnectors": [
@@ -7200,8 +7613,18 @@
                   "ap2ID": "id-1286"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1286",
+                  "ap2ID": "id-2044"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2044",
+                  "ap2ID": "id-2051"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2051",
                   "ap2ID": "id-1262"
                 }
               ],
@@ -7295,6 +7718,43 @@
                     }
                   ],
                   "selectedColor": "Tan"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.9,
+                  "y": 0.6,
+                  "uniqueID": "id-2058",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage floor)",
+                      "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage floor)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 3
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 131.97
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage floor)",
+                    "numberNeeded": 3,
+                    "costUSD": 131.97,
+                    "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                  }
                 }
               ],
               "allConnectors": [
@@ -7314,8 +7774,13 @@
                   "ap2ID": "id-1307"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1307",
+                  "ap2ID": "id-2058"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2058",
                   "ap2ID": "id-1291"
                 }
               ],
@@ -7405,6 +7870,43 @@
                         }
                       ],
                       "selectedColor": "Tan"
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.88,
+                      "y": 0.6,
+                      "uniqueID": "id-2107",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)",
+                          "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 0.34
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 14.96
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm",
+                          "currentEquation": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)",
+                        "numberNeeded": 0.34,
+                        "costUSD": 14.96,
+                        "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                      }
                     }
                   ],
                   "allConnectors": [
@@ -7419,8 +7921,13 @@
                       "ap2ID": "id-1326"
                     },
                     {
-                      "ap2Name": "number or geometry",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-1326",
+                      "ap2ID": "id-2107"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-2107",
                       "ap2ID": "id-1316"
                     }
                   ],
@@ -7878,6 +8385,43 @@
                     }
                   ],
                   "selectedColor": "Orange"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.88,
+                  "y": 0.6,
+                  "uniqueID": "id-2065",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (hatch lid, painted)",
+                      "currentEquation": "23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (hatch lid, painted)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 42.65
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683",
+                      "currentEquation": "https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "23/32 in. x 4 x 8 ft fir sheathing plywood, 439614 (hatch lid, painted)",
+                    "numberNeeded": 1,
+                    "costUSD": 42.65,
+                    "source": "https://www.homedepot.com/p/23-32-in-x-4-ft-x-8-ft-Fir-Sheathing-Plywood-Actual-0-688-in-x-48-in-x-96-in-439614/100034683"
+                  }
                 }
               ],
               "allConnectors": [
@@ -7892,8 +8436,13 @@
                   "ap2ID": "id-1411"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1411",
+                  "ap2ID": "id-2065"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2065",
                   "ap2ID": "id-1401"
                 }
               ],
@@ -8031,6 +8580,43 @@
                         }
                       ],
                       "selectedColor": "Tan"
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.88,
+                      "y": 0.6,
+                      "uniqueID": "id-2072",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail post)",
+                          "currentEquation": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail post)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 12.98
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm",
+                          "currentEquation": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail post)",
+                        "numberNeeded": 1,
+                        "costUSD": 12.98,
+                        "source": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm"
+                      }
                     }
                   ],
                   "allConnectors": [
@@ -8045,8 +8631,13 @@
                       "ap2ID": "id-1442"
                     },
                     {
-                      "ap2Name": "number or geometry",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-1442",
+                      "ap2ID": "id-2072"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-2072",
                       "ap2ID": "id-1432"
                     }
                   ],
@@ -8164,6 +8755,43 @@
                         }
                       ],
                       "selectedColor": "Tan"
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.88,
+                      "y": 0.6,
+                      "uniqueID": "id-2079",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)",
+                          "currentEquation": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 12.98
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm",
+                          "currentEquation": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)",
+                        "numberNeeded": 1,
+                        "costUSD": 12.98,
+                        "source": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm"
+                      }
                     }
                   ],
                   "allConnectors": [
@@ -8178,8 +8806,13 @@
                       "ap2ID": "id-1469"
                     },
                     {
-                      "ap2Name": "number or geometry",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-1469",
+                      "ap2ID": "id-2079"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-2079",
                       "ap2ID": "id-1459"
                     }
                   ],
@@ -8451,6 +9084,43 @@
                     }
                   ],
                   "selectedColor": "Tan"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.88,
+                  "y": 0.6,
+                  "uniqueID": "id-2086",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench end frame)",
+                      "currentEquation": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench end frame)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 41.98
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench end frame)",
+                    "numberNeeded": 1,
+                    "costUSD": 41.98,
+                    "source": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                  }
                 }
               ],
               "allConnectors": [
@@ -8465,8 +9135,13 @@
                   "ap2ID": "id-1512"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1512",
+                  "ap2ID": "id-2086"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2086",
                   "ap2ID": "id-1502"
                 }
               ],
@@ -8608,6 +9283,43 @@
                     }
                   ],
                   "selectedColor": "Tan"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.92,
+                  "y": 0.6,
+                  "uniqueID": "id-2093",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (deck bench seat slats)",
+                      "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (deck bench seat slats)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 2
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 87.98
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (deck bench seat slats)",
+                    "numberNeeded": 2,
+                    "costUSD": 87.98,
+                    "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
+                  }
                 }
               ],
               "allConnectors": [
@@ -8627,8 +9339,13 @@
                   "ap2ID": "id-1545"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1545",
+                  "ap2ID": "id-2093"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2093",
                   "ap2ID": "id-1529"
                 }
               ],
@@ -8698,6 +9415,43 @@
                     }
                   ],
                   "selectedColor": "Tan"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.88,
+                  "y": 0.6,
+                  "uniqueID": "id-2100",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench back rail)",
+                      "currentEquation": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench back rail)"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 41.98
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench back rail)",
+                    "numberNeeded": 1,
+                    "costUSD": 41.98,
+                    "source": "https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm"
+                  }
                 }
               ],
               "allConnectors": [
@@ -8712,8 +9466,13 @@
                   "ap2ID": "id-1560"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1560",
+                  "ap2ID": "id-2100"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2100",
                   "ap2ID": "id-1550"
                 }
               ],
@@ -10163,6 +10922,43 @@
               ]
             },
             {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.9,
+              "y": 0.7,
+              "uniqueID": "id-2009",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Midwest Fastener #9 x 2-1/2 in. stainless deck screws, 5 lb box (~426), model 09614 (all decking)",
+                  "currentEquation": "Midwest Fastener #9 x 2-1/2 in. stainless deck screws, 5 lb box (~426), model 09614 (all decking)"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 3
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 323.07
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://www.menards.com/main/hardware/fasteners-connectors/screws/deck-screws/midwest-fastener-reg-9-x-2-1-2-star-drive-stainless-steel-exterior-bugle-head-deck-screw-5-lb-box/09614/p-1444439711816-c-8929.htm",
+                  "currentEquation": "https://www.menards.com/main/hardware/fasteners-connectors/screws/deck-screws/midwest-fastener-reg-9-x-2-1-2-star-drive-stainless-steel-exterior-bugle-head-deck-screw-5-lb-box/09614/p-1444439711816-c-8929.htm"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Midwest Fastener #9 x 2-1/2 in. stainless deck screws, 5 lb box (~426), model 09614 (all decking)",
+                "numberNeeded": 3,
+                "costUSD": 323.07,
+                "source": "https://www.menards.com/main/hardware/fasteners-connectors/screws/deck-screws/midwest-fastener-reg-9-x-2-1-2-star-drive-stainless-steel-exterior-bugle-head-deck-screw-5-lb-box/09614/p-1444439711816-c-8929.htm"
+              }
+            },
+            {
               "atomType": "Output",
               "x": 0.98,
               "y": 0.5,
@@ -10221,6 +11017,43 @@
                   "selectedColor": "Tan"
                 },
                 {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.88,
+                  "y": 0.6,
+                  "uniqueID": "id-2002",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "AC2 5/4 x 6 x 16' #2 green pressure-treated decking, SKU 1110669",
+                      "currentEquation": "AC2 5/4 x 6 x 16' #2 green pressure-treated decking, SKU 1110669"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 18.88
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.menards.com/main/building-materials/decking-deck-materials/pressure-treated-decking/ac2-reg-2-standard-grade-green-pressure-treated-thick-decking/1110669/p-1444422768455-c-4522727767159534.htm",
+                      "currentEquation": "https://www.menards.com/main/building-materials/decking-deck-materials/pressure-treated-decking/ac2-reg-2-standard-grade-green-pressure-treated-thick-decking/1110669/p-1444422768455-c-4522727767159534.htm"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "AC2 5/4 x 6 x 16' #2 green pressure-treated decking, SKU 1110669",
+                    "numberNeeded": 1,
+                    "costUSD": 18.88,
+                    "source": "https://www.menards.com/main/building-materials/decking-deck-materials/pressure-treated-decking/ac2-reg-2-standard-grade-green-pressure-treated-thick-decking/1110669/p-1444422768455-c-4522727767159534.htm"
+                  }
+                },
+                {
                   "atomType": "Output",
                   "x": 0.98,
                   "y": 0.5,
@@ -10256,8 +11089,13 @@
                   "ap2ID": "id-1006"
                 },
                 {
-                  "ap2Name": "number or geometry",
+                  "ap2Name": "geometry",
                   "ap1ID": "id-1006",
+                  "ap2ID": "id-2002"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2002",
                   "ap2ID": "id-996"
                 },
                 {
@@ -10291,8 +11129,13 @@
               "ap2ID": "id-1089"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-1089",
+              "ap2ID": "id-2009"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-2009",
               "ap2ID": "id-989"
             },
             {
