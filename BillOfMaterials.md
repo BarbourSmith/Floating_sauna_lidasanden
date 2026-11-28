@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|Wood-fired sauna stove with stone basket (~20 kW, for 20-30 m3 room)|2|$0.00||
+|Concrete floating pontoon, 2.6 x 3.1 m, 450 mm freeboard section|2|$0.00||
+|Insulated stainless chimney pipe, 150 mm, black (2.6 m incl. roof flashing)|2|$0.00||
+|Total: |6|$0.00| |
