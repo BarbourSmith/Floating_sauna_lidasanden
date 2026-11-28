@@ -1651,7 +1651,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2620
+                      "ioValue": 2600
                     },
                     {
                       "name": "y length",
@@ -1687,7 +1687,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1310
+                      "ioValue": 1300
                     },
                     {
                       "name": "yDist",
@@ -1971,7 +1971,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 3388.5
+                      "ioValue": 3450
                     },
                     {
                       "name": "y length",
@@ -1991,7 +1991,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1455.75
+                      "ioValue": 1425
                     },
                     {
                       "name": "yDist",
@@ -4492,6 +4492,21 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Readme",
+      "x": 0.15,
+      "y": 0.15,
+      "uniqueID": "id-1609",
+      "name": "README",
+      "ioValues": [
+        {
+          "name": "value",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "readMeText": "Readme text here",
+      "global": true
     },
     {
       "atomType": "Output",
