@@ -29,9 +29,9 @@
 |Simpson Strong-Tie LUS28Z ZMAX face-mount joist hanger, 2x8|24|$67.92|https://www.homedepot.com/p/Simpson-Strong-Tie-LUS-ZMAX-Galvanized-Face-Mount-Joist-Hanger-for-2x8-Nominal-Lumber-LUS28Z/100374921|
 |AC2 5/4 x 6 x 16' #2 green pressure-treated decking, SKU 1110669|43|$811.84|https://www.menards.com/main/building-materials/decking-deck-materials/pressure-treated-decking/ac2-reg-2-standard-grade-green-pressure-treated-thick-decking/1110669/p-1444422768455-c-4522727767159534.htm|
 |5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (sauna floor boards)|24|$1055.76|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
-|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)|13|$571.87|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)|11|$483.89|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
 |5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage floor)|3|$131.97|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
-|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)|1.36|$59.84|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
+|5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 2.5 treads)|1.6|$70.40|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
 |5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (deck bench seat slats)|2|$87.98|https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm|
 |1 x 10 x 12' Red Cedar Board, SKU 1071740 (roof fascia)|12|$835.08|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-10-red-cedar-board/1071740/p-1444422755823-c-13115.htm|
 |1 x 8 x 12' Red Cedar Board, SKU 1071588 (porthole trim ring segments)|8|$335.84|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
@@ -39,7 +39,7 @@
 |1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench end frame)|2|$83.96|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
 |1 x 8 x 12' Red Cedar Board, SKU 1071588 (bench back rail)|2|$83.96|https://www.menards.com/main/building-materials/lumber-boards/boards/1-x-8-red-cedar-board/1071588/p-1444422747275-c-13115.htm|
 |AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail post)|2|$25.96|https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm|
-|AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)|1|$12.98|https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm|
+|AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail side rail)|2|$25.96|https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm|
 |Seal Trust EPDM latex bonding adhesive, 1 gal (100 sq ft), MSTLB-1|6|$419.70|https://www.menards.com/main/building-materials/roofing/low-slope-roofing/epdm-rubber-roofing-latex-bonding-adhesive/mstlb-1/p-1642874273723018-c-5821.htm|
 |10' x 20' EPDM rubber roofing, 45 mil, SKU 1519008 (2 sheets seamed, turned down over fascia)|4|$879.96|https://www.menards.com/main/building-materials/roofing/low-slope-roofing/epdm-rubber-roofing/1519008/p-1642874302869933-c-5821.htm|
 |Grip Fast 2 in. 15-deg stainless ring-shank siding nails, 600 ct (all cabin cladding and paneling)|12|$341.88|https://www.menards.com/main/hardware/fasteners-connectors/collated-nails-screws-staples/collated-nails-cleats/grip-fast-reg-15-deg-wire-stainless-steel-ring-shank-full-round-head-siding-nail-600-count/hpl2088235/p-1642874278008372-c-19718.htm|
@@ -53,4 +53,4 @@
 |Harvia WHP1500 stainless steel chimney kit (1.5 m insulated chimney + 1 m smoke pipe, roof flange, cap)|2|$2974.00|https://www.saunaplace.com/products/harvia-stainless-steel-chimney-kit|
 |Sauna foil vapor barrier, 3.28 x 82 ft roll (269 sq ft), covers slanted wall + both gable walls|2|$105.98|https://www.saunaplace.com/products/type-c-single-sided-foil-vapor-barrier|
 |Sauna foil vapor barrier, 3.28 x 82 ft roll (269 sq ft), covers ceiling + deck-side wall|2|$105.98|https://www.saunaplace.com/products/type-c-single-sided-foil-vapor-barrier|
-|Total: |883.36|$47874.89| |
+|Total: |882.6|$47810.45| |

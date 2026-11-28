@@ -7418,11 +7418,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2480
+                      "ioValue": 1880
                     },
                     {
                       "name": "y length",
-                      "ioValue": 880
+                      "ioValue": 980
                     }
                   ]
                 },
@@ -7434,11 +7434,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2400
+                      "ioValue": 1800
                     },
                     {
                       "name": "y length",
-                      "ioValue": 800
+                      "ioValue": 900
                     }
                   ]
                 },
@@ -7486,7 +7486,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1100
+                      "ioValue": 900
                     },
                     {
                       "name": "yDist",
@@ -7529,11 +7529,11 @@
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 13
+                      "ioValue": 11
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 571.87
+                      "ioValue": 483.89
                     },
                     {
                       "name": "Source Link",
@@ -7543,8 +7543,8 @@
                   ],
                   "BOMitem": {
                     "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge cage wall slats, untreated for in-water use)",
-                    "numberNeeded": 13,
-                    "costUSD": 571.87,
+                    "numberNeeded": 11,
+                    "costUSD": 483.89,
                     "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
                   }
                 },
@@ -7658,11 +7658,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2400
+                      "ioValue": 1800
                     },
                     {
                       "name": "y length",
-                      "ioValue": 800
+                      "ioValue": 900
                     }
                   ]
                 },
@@ -7694,7 +7694,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1100
+                      "ioValue": 900
                     },
                     {
                       "name": "yDist",
@@ -7838,7 +7838,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 800
+                          "ioValue": 900
                         }
                       ]
                     },
@@ -7884,16 +7884,16 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)",
-                          "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)"
+                          "ioValue": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 2.5 treads)",
+                          "currentEquation": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 2.5 treads)"
                         },
                         {
                           "name": "Number Needed",
-                          "ioValue": 0.34
+                          "ioValue": 0.4
                         },
                         {
                           "name": "Cost (USD)",
-                          "ioValue": 14.96
+                          "ioValue": 17.6
                         },
                         {
                           "name": "Source Link",
@@ -7902,9 +7902,9 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 3 treads)",
-                        "numberNeeded": 0.34,
-                        "costUSD": 14.96,
+                        "BOMitemName": "5/4 x 6 x 16' Red Cedar Decking, SKU 1072723 (plunge step treads; one board makes 2.5 treads)",
+                        "numberNeeded": 0.4,
+                        "costUSD": 17.6,
                         "source": "https://www.menards.com/main/building-materials/decking-deck-materials/wood-decking/5-4-x-6-red-cedar-decking/1072723/p-1444422390819-c-13469.htm"
                       }
                     }
@@ -7951,7 +7951,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": -300
+                      "ioValue": 300
                     },
                     {
                       "name": "distY",
@@ -8115,7 +8115,7 @@
                         },
                         {
                           "name": "distX",
-                          "ioValue": -300
+                          "ioValue": 300
                         },
                         {
                           "name": "distY",
@@ -8289,7 +8289,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2150
+                      "ioValue": 150
                     },
                     {
                       "name": "yDist",
@@ -8349,11 +8349,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2400
+                      "ioValue": 1800
                     },
                     {
                       "name": "y length",
-                      "ioValue": 420
+                      "ioValue": 470
                     }
                   ]
                 },
@@ -8460,11 +8460,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1100
+                  "ioValue": 900
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -20
+                  "ioValue": -95
                 },
                 {
                   "name": "zDist",
@@ -8484,11 +8484,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1100
+                  "ioValue": 900
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 1220
+                  "ioValue": 1295
                 },
                 {
                   "name": "zDist",
@@ -8564,7 +8564,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 1000
+                          "ioValue": 900
                         }
                       ]
                     },
@@ -8655,11 +8655,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2340
+                      "ioValue": -50
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 165
+                      "ioValue": 190
                     },
                     {
                       "name": "zDist",
@@ -8679,11 +8679,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2340
+                      "ioValue": -50
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1035
+                      "ioValue": 1010
                     },
                     {
                       "name": "zDist",
@@ -8696,7 +8696,7 @@
                   "x": 0.15,
                   "y": 0.7,
                   "uniqueID": "id-1457",
-                  "name": "Handrail Top Rail",
+                  "name": "Handrail Side Rail",
                   "topLevel": false,
                   "allAtoms": [
                     {
@@ -8719,11 +8719,11 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 70
+                          "ioValue": 1803
                         },
                         {
                           "name": "y length",
-                          "ioValue": 940
+                          "ioValue": 70
                         }
                       ]
                     },
@@ -8769,8 +8769,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)",
-                          "currentEquation": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)"
+                          "ioValue": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail side rail)",
+                          "currentEquation": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail side rail)"
                         },
                         {
                           "name": "Number Needed",
@@ -8787,7 +8787,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail top rail)",
+                        "BOMitemName": "AC2 4 x 4 x 8' #2 ground contact green pressure-treated timber, SKU 1112214 (handrail side rail)",
                         "numberNeeded": 1,
                         "costUSD": 12.98,
                         "source": "https://www.menards.com/main/building-materials/lumber-boards/timbers-logs/ac2-reg-4-x-4-2-ground-contact-green-pressure-treated-timber/1112214/p-1444422036847-c-13131.htm"
@@ -8819,30 +8819,6 @@
                   "fileTypeVersion": 1
                 },
                 {
-                  "atomType": "Move",
-                  "x": 0.4,
-                  "y": 0.7,
-                  "uniqueID": "id-1472",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 2340
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 600
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 1700
-                    }
-                  ]
-                },
-                {
                   "atomType": "Assembly",
                   "x": 0.7,
                   "y": 0.5,
@@ -8867,6 +8843,106 @@
                     {
                       "name": "Shape4",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape5",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.35,
+                  "y": 0.7,
+                  "uniqueID": "id-2114",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 901.5
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.45,
+                  "y": 0.7,
+                  "uniqueID": "id-2120",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 46.1
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.55,
+                  "y": 0.65,
+                  "uniqueID": "id-2126",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -50
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 190
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1540
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.55,
+                  "y": 0.8,
+                  "uniqueID": "id-2132",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -50
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1010
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 1540
                     }
                   ]
                 }
@@ -8895,17 +8971,37 @@
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-1457",
-                  "ap2ID": "id-1472"
-                },
-                {
-                  "ap2Name": "Shape3",
-                  "ap1ID": "id-1472",
-                  "ap2ID": "id-1478"
+                  "ap2ID": "id-2114"
                 },
                 {
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-1478",
                   "ap2ID": "id-1428"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2114",
+                  "ap2ID": "id-2120"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2120",
+                  "ap2ID": "id-2126"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2120",
+                  "ap2ID": "id-2132"
+                },
+                {
+                  "ap2Name": "Shape3",
+                  "ap1ID": "id-2126",
+                  "ap2ID": "id-1478"
+                },
+                {
+                  "ap2Name": "Shape4",
+                  "ap1ID": "id-2132",
+                  "ap2ID": "id-1478"
                 }
               ],
               "fileTypeVersion": 1
@@ -10421,11 +10517,11 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 2400
+                  "ioValue": 1800
                 },
                 {
                   "name": "y length",
-                  "ioValue": 800
+                  "ioValue": 900
                 }
               ]
             },
@@ -10441,7 +10537,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1100
+                  "ioValue": 900
                 },
                 {
                   "name": "yDist",
