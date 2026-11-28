@@ -8,8 +8,8 @@
   "allAtoms": [
     {
       "atomType": "Molecule",
-      "x": 0.4954,
-      "y": 0.3915,
+      "x": 0.5033,
+      "y": 0.4366,
       "uniqueID": "id-123",
       "name": "Sauna Cabin",
       "topLevel": false,
@@ -74,11 +74,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 4300
+                      "ioValue": 4700
                     },
                     {
                       "name": "y length",
-                      "ioValue": 3300
+                      "ioValue": 3400
                     }
                   ]
                 },
@@ -94,11 +94,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2150
+                      "ioValue": 2350
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1650
+                      "ioValue": 1700
                     },
                     {
                       "name": "zDist",
@@ -186,7 +186,7 @@
                         },
                         {
                           "name": "z-axis degrees",
-                          "ioValue": -30
+                          "ioValue": -33
                         }
                       ]
                     },
@@ -202,7 +202,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 2380.7
+                          "ioValue": 2678.5
                         },
                         {
                           "name": "yDist",
@@ -319,7 +319,7 @@
                         },
                         {
                           "name": "z-axis degrees",
-                          "ioValue": 3.91
+                          "ioValue": 4
                         }
                       ]
                     },
@@ -339,7 +339,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 2475
+                          "ioValue": 2400
                         },
                         {
                           "name": "zDist",
@@ -562,11 +562,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2120
+                      "ioValue": 2420
                     },
                     {
                       "name": "y length",
-                      "ioValue": 1700
+                      "ioValue": 2400
                     }
                   ]
                 },
@@ -582,11 +582,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2940
+                      "ioValue": 3390
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1350
+                      "ioValue": 1600
                     },
                     {
                       "name": "zDist",
@@ -653,7 +653,7 @@
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 1000
+                      "ioValue": 1100
                     }
                   ]
                 },
@@ -669,11 +669,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1190
+                      "ioValue": 1380
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1510
+                      "ioValue": 1575
                     },
                     {
                       "name": "zDist",
@@ -1651,11 +1651,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 2335
+                      "ioValue": 2620
                     },
                     {
                       "name": "y length",
-                      "ioValue": 3000
+                      "ioValue": 3100
                     }
                   ]
                 },
@@ -1687,7 +1687,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1167.5
+                      "ioValue": 1310
                     },
                     {
                       "name": "yDist",
@@ -1769,7 +1769,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 2760
+                      "ioValue": 2860
                     }
                   ]
                 },
@@ -1785,7 +1785,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 2500
+                      "ioValue": 2400
                     }
                   ]
                 },
@@ -1825,7 +1825,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 800
+                      "ioValue": 700
                     }
                   ]
                 },
@@ -1841,7 +1841,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 2050
+                      "ioValue": 1900
                     }
                   ]
                 },
@@ -1861,7 +1861,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -750
+                      "ioValue": -850
                     },
                     {
                       "name": "zDist",
@@ -1971,11 +1971,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 3431
+                      "ioValue": 3388.5
                     },
                     {
                       "name": "y length",
-                      "ioValue": 3000
+                      "ioValue": 3100
                     }
                   ]
                 },
@@ -1991,7 +1991,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1484.5
+                      "ioValue": 1455.75
                     },
                     {
                       "name": "yDist",
@@ -2035,7 +2035,7 @@
                     },
                     {
                       "name": "y-axis degrees",
-                      "ioValue": -60
+                      "ioValue": -57
                     },
                     {
                       "name": "z-axis degrees",
@@ -2055,7 +2055,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 2450
+                      "ioValue": 2750
                     },
                     {
                       "name": "yDist",
@@ -2143,11 +2143,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 5050
+                      "ioValue": 5622
                     },
                     {
                       "name": "y length",
-                      "ioValue": 3600
+                      "ioValue": 3700
                     }
                   ]
                 },
@@ -2163,7 +2163,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1825
+                      "ioValue": 2031
                     },
                     {
                       "name": "yDist",
@@ -2187,7 +2187,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 250
+                      "ioValue": 300
                     }
                   ]
                 },
@@ -2207,7 +2207,7 @@
                     },
                     {
                       "name": "y-axis degrees",
-                      "ioValue": -3.91
+                      "ioValue": -4
                     },
                     {
                       "name": "z-axis degrees",
@@ -2235,7 +2235,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 2350
+                      "ioValue": 2250
                     }
                   ]
                 },
@@ -2315,11 +2315,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 4990
+                      "ioValue": 5562
                     },
                     {
                       "name": "y length",
-                      "ioValue": 3540
+                      "ioValue": 3640
                     }
                   ]
                 },
@@ -2335,7 +2335,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 1825
+                      "ioValue": 2031
                     },
                     {
                       "name": "yDist",
@@ -2343,7 +2343,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 250
+                      "ioValue": 300
                     }
                   ]
                 },
@@ -2379,7 +2379,7 @@
                     },
                     {
                       "name": "y-axis degrees",
-                      "ioValue": -3.91
+                      "ioValue": -4
                     },
                     {
                       "name": "z-axis degrees",
@@ -2407,7 +2407,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 2350
+                      "ioValue": 2250
                     }
                   ]
                 },
@@ -2491,7 +2491,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 790
+                      "ioValue": 690
                     }
                   ]
                 },
@@ -2507,7 +2507,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 2040
+                      "ioValue": 1890
                     }
                   ]
                 },
@@ -2527,7 +2527,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -750
+                      "ioValue": -850
                     },
                     {
                       "name": "zDist",
@@ -2598,7 +2598,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": -1380
+                  "ioValue": -1430
                 },
                 {
                   "name": "zDist",
@@ -2622,7 +2622,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 1500
+                  "ioValue": 1550
                 },
                 {
                   "name": "zDist",
@@ -2810,7 +2810,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 2700
+                          "ioValue": 2800
                         }
                       ]
                     },
@@ -3262,7 +3262,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 2700
+                          "ioValue": 2800
                         }
                       ]
                     },
@@ -3423,7 +3423,7 @@
                 },
                 {
                   "name": "distZ",
-                  "ioValue": 450
+                  "ioValue": 400
                 }
               ],
               "topLevel": false,
@@ -3587,7 +3587,7 @@
                     },
                     {
                       "name": "distZ",
-                      "ioValue": 450
+                      "ioValue": 400
                     }
                   ],
                   "interpreterVersion": 1,
@@ -3753,7 +3753,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1500
+                  "ioValue": 1700
                 },
                 {
                   "name": "yDist",
@@ -4021,11 +4021,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 700
+                  "ioValue": 800
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 800
+                  "ioValue": 850
                 },
                 {
                   "name": "zDist",
@@ -4136,7 +4136,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 2600
+                  "ioValue": 2550
                 }
               ]
             },
@@ -4152,11 +4152,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 700
+                  "ioValue": 800
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 800
+                  "ioValue": 850
                 },
                 {
                   "name": "zDist",
@@ -4271,7 +4271,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 2600
+                  "ioValue": 2750
                 },
                 {
                   "name": "y length",
@@ -4307,7 +4307,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 1150
+                  "ioValue": 1375
                 },
                 {
                   "name": "yDist",
