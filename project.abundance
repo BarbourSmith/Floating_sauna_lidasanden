@@ -4291,7 +4291,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 450
+                  "ioValue": 1000
                 }
               ]
             },
@@ -4315,7 +4315,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": -650
+                  "ioValue": -1200
                 }
               ]
             },
